@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brick Summaries</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: #f8fafc;
+    color: #1a1a1a;
+    min-height: 100vh;
+  }
+  header {
+    background: #fff;
+    border-bottom: 3px solid #2563eb;
+    padding: 32px 24px 28px;
+    text-align: center;
+  }
+  header h1 {
+    font-size: 2em;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+  }
+  header p {
+    color: #64748b;
+    font-size: 1.05em;
+  }
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px 20px 60px;
+  }
+  .brick-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .brick-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 22px 26px;
+    text-decoration: none;
+    color: inherit;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    display: block;
+  }
+  .brick-card:hover {
+    border-color: #2563eb;
+    box-shadow: 0 2px 12px rgba(37, 99, 235, 0.1);
+  }
+  .brick-card h2 {
+    font-size: 1.2em;
+    color: #2563eb;
+    margin-bottom: 6px;
+  }
+  .brick-card .meta {
+    font-size: 0.85em;
+    color: #94a3b8;
+    margin-bottom: 8px;
+  }
+  .brick-card .description {
+    font-size: 0.95em;
+    color: #475569;
+    line-height: 1.5;
+  }
+  .tag {
+    display: inline-block;
+    background: #eff6ff;
+    color: #2563eb;
+    font-size: 0.78em;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 4px;
+    margin-right: 6px;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: #94a3b8;
+    font-size: 0.85em;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Brick Summaries</h1>
+  <p>Condensed, figure-rich study guides from ScholarRX Brick Exchange</p>
+</header>
+
+<div class="container">
+  <div class="brick-list">
+
+    <a class="brick-card" href="summaries/GI_Bleeding_Brick_Summary.html">
+      <h2>Evaluation of Gastrointestinal Bleeding</h2>
+      <div class="meta">
+        <span class="tag">IS2</span>
+        9 figures &middot; Upper &amp; lower GI sources &middot; Workup &amp; management
+      </div>
+      <div class="description">
+        Classification by ligament of Treitz, clinical signs (hematemesis, melena, hematochezia), causes (erosive disease, Mallory-Weiss, varices, hemorrhoids, diverticular disease, CRC), lab workup, endoscopic evaluation, and cause-specific treatments.
+      </div>
+    </a>
+
+    <a class="brick-card" href="summaries/Gastric_Esophageal_Neoplasms_Brick_Summary.html">
+      <h2>Gastric &amp; Esophageal Neoplasms</h2>
+      <div class="meta">
+        <span class="tag">IS2</span>
+        15 figures &middot; Polyps &middot; Adenocarcinoma &middot; MALT &middot; GIST &middot; Esophageal cancer
+      </div>
+      <div class="description">
+        Gastric polyps (hyperplastic, fundic gland, adenomatous), gastric adenocarcinoma (intestinal vs. diffuse/linitis plastica), MALT lymphoma, GIST &amp; imatinib, esophageal adenocarcinoma vs. SCC with full histology and carcinogenesis pathways.
+      </div>
+    </a>
+
+  </div>
+</div>
+
+<footer>
+  Built with the ScholarRX Brick Summarizer
+</footer>
+
+</body>
+</html>
